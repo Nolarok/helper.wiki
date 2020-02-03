@@ -10,7 +10,7 @@
     Layout = "~/Views/Shared/_DetailsLayoutStyled.cshtml";   <=========================== вот тут
 }
 ```
-#### @Head (локальные стили страницы)
+#### @Head (Локальные стили страницы)
 ```
 @section Head {
     <style>
@@ -21,7 +21,7 @@
 }
 ```
 
-#### @Breadcrumb (хлебные крошки)
+#### @Breadcrumb (Хлебные крошки)
 
 
 #### @ActionBar (Строка управления)
