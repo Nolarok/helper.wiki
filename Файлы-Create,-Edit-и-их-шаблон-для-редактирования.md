@@ -8,7 +8,7 @@
             @Html.AntiForgeryToken()
             @Html.EditorForModel()
         </div>
-        @Html.Partial("SaveCancelButtons", "5")
+        @Html.Partial("SaveCancelButtons")
     }
 </div>
 ```
