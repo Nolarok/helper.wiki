@@ -14,7 +14,7 @@
 ```
 @section Head {
     <style>
-        .contracts .control {
+        .contracts .control {  <=== пример
             margin-bottom: 16px;
         }
     </style>
