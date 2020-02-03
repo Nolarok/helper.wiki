@@ -1,6 +1,4 @@
-### Рендер функции C#
-
-#### FapEditorFor (input[text] / textarea)
+## FapEditorFor (input[text] / textarea)
 
 *  arg1: фун-я возвращающая ссылку на поле модели
 *  arg2: boolean, только чтение (false по умолчанию)
@@ -12,7 +10,7 @@
 @Html.FapEditorFor(model => model.NUMBER)
 ```
 
-#### FapEditorFor (Селект в модалке)
+## FapEditorFor (Селект в модалке)
 * arg1: фун-я возвращающая ссылку на поле модели содержащее label
 * arg2: фун-я возвращающая ссылку на поле модели содержащее id записи
 * arg3: ID кнопки редактирования
@@ -23,7 +21,7 @@
 @Html.FapSelectEditorFor(model => model.EA_SYS_SOFT_NAME, model => model.EA_SYS_SOFT_ID, "editSoftBtn", "removeSoftBtn")
 ```
 
-#### FapCheckboxFor (Чек-бокс)
+## FapCheckboxFor (Чек-бокс)
 
 * arg1: фун-я возвращающая ссылку на поле модели
 * arg2: boolean, только чтение (false по умолчанию)
@@ -33,7 +31,7 @@
 @Html.FapCheckboxFor(model => model.NUMBER)
 ```
 
-#### FapDropDownFor (Дропдаун)
+## FapDropDownFor (Дропдаун)
 
 * arg1: фун-я возвращающая ссылку на поле модели
 * arg2: настройки раскрывающегося списка Kendo, см. [документацию](https://docs.telerik.com/aspnet-mvc/api/Kendo.Mvc.UI.Fluent/DropDownListBuilder)
@@ -50,7 +48,7 @@
 )
 ```
 
-#### FapDisplayFor (Вывод значения)
+## FapDisplayFor (Вывод значения)
 
 * arg1: фун-я возвращающая ссылку на поле модели
 * arg2: url (строка), делает поле ссылкой (обычно генерится из функцией Url.Action)
@@ -63,7 +61,7 @@
 @Html.FapDisplayFor(model => model.FileDisplayName, Url.Action("Download", "SubjDistributionObject", new { id = Model.DistributiveId }), Model.CanEdit)
 ```
 
-#### FapDisplayForValue (Вывод значения, с форматом значения)
+## FapDisplayForValue (Вывод значения, с форматом значения)
 
 * arg1: фун-я возвращающая ссылку на поле модели
 * arg2: строка, которая будет подставляться в значение инпута
@@ -73,7 +71,7 @@
 @Html.FapDisplayForValue(model => model.ID, "MQ_MANAGER-" + Model.ID)
 ```
 
-#### Рендер изображения
+## Рендер изображения
 Пример:
 ```
 @Html.Raw(File.ReadAllText(Server.MapPath("~/Images/collapse-icon.svg")))
