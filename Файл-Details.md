@@ -33,6 +33,7 @@
 * title и значение в (`<a> *значение* </a>`)
 
 ```
+@section ActionBar {
  <ul class="nav navbar-nav navbar-right">
         <li>
             <a 
@@ -46,11 +47,13 @@
             </a>
         </li>
     </ul>
+}
 ```
 #### @TopItems (Статично отображающиеся поля)
 
 Шаблон:
 ```
+@section TopItems {
    <div class="details-page__form" style="flex-direction: column">
         <div class="row">
             <div class="col-md-4">
@@ -64,12 +67,14 @@
             </div>
         </div>
     </div>
+}
 ```
 
 #### @AuxItems (Поля с переключением видимости / Строка с доп. информацией)
 
 Шаблон (Только инфа о дате и имени)
 ```
+@section AuxItems {
     <div class="aux-info">
         <div class="details-page__collapse-main">
             <div class="details-page__info-user-wrapper">
@@ -79,10 +84,12 @@
             </div>
         </div>
     </div>
+}
 ```
 
 Шаблон (с раскрывающейся панелью):
 ```
+@section AuxItems {
     <div class="aux-info">
         <div id="demo" class="collapse">
             <div class="container-fluid details-page__container-body-info">
@@ -111,6 +118,7 @@
             </button>
         </div>
     </div>
+}
 ```
 Шаблон (с раскрывающейся панелью c [группировками](http://77.246.234.18:50080/Fap/Requirements/DemandObject/Details/825)):
 ```
